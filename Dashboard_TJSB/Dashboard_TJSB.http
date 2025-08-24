@@ -1,0 +1,6 @@
+@Dashboard_TJSB_HostAddress = http://localhost:5145
+
+GET {{Dashboard_TJSB_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
